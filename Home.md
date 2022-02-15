@@ -1,0 +1,7 @@
+Welcome to the sfx wiki!
+
+The purpose of this wiki is not to make a new Confluence. This wiki aims at the following:
+
+clear, actionable documentation on concepts we need during beamtime.
+context and links to scripts and code snippets ready to roll in production.
+collective maintaining of important files such as latest detector geometry, etc.
