@@ -1,2 +1,6 @@
 [[ Home ]]
 - [[ Get started ]]
+- [[ Detectors ]]
+  - [[ Detector calibration ]]
+  - [[ Detector geometry ]]
+- [[ Timetool analysis ]]
