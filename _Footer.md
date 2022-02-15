@@ -1,0 +1,1 @@
+When creating a new page, please add it (in alphabetical order) to the sidebar.
