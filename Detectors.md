@@ -1,3 +1,1 @@
 They detect.
-
-[[ Detector calibration ]]
