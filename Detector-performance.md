@@ -7,7 +7,7 @@ Please use the "Other detector" page for reporting on detector problems other th
 Please format entries as follows:
 
 ### Experiment ID
-### Date: YYYYMMDD-YYYYMMDD
+### Date: YYYYMMDD
 ### Data Analysis POC
 
 * List any related geometry and mask files here.  
