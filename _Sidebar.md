@@ -3,4 +3,9 @@
 - [[ Detectors ]]
   - [[ Detector calibration ]]
   - [[ Detector geometry ]]
+  - [[Detector performance ]]
+    - [[ Epix ]]
+    - [[ Jungfrau ]]
+    - [[ Rayonix ]]
+
 - [[ Timetool analysis ]]
