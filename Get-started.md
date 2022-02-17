@@ -14,9 +14,9 @@ This permits loading modules directly in IPython, e.g.: `from sfx_utils.psana_in
 
 <br />
 
-Alternatively, one can open a JupyterHub LCLS-I py3 instance from https://pswww.slac.stanford.edu/ and include the following:
+Alternatively, one can open a JupyterHub instance using the LCLS-I py3 kernel from https://pswww.slac.stanford.edu/. Running the following:
 ```
 import sys
 sys.path.append("/cds/home/{path_to}/sfx_utils/sfx_utils/")
 ```
-so that the desired modules can be conveniently imported, e.g.: `from psana_interface import *`
+enables the desired modules to be conveniently imported, e.g.: `from psana_interface import *`
