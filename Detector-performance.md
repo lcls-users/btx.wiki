@@ -6,7 +6,7 @@ Please use the "Other detector" page for reporting on detector problems other th
 
 Please format entries as follows:
 
-## Experiment ID
+### Experiment ID
 ### Date: YYYYMMDD-YYYYMMDD
 ### Data Analysis POC
 
