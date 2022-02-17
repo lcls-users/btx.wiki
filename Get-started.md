@@ -10,7 +10,7 @@ Then from the terminal, activate a psana conda environment:
 ```
 $ source /reg/g/psdm/etc/psconda.sh -py3
 ```
-This permits loading modules directly in ipython, e.g. as follows: `from sfx_utils.psana_interface import *`
+This permits loading modules directly in IPython, e.g.: `from sfx_utils.psana_interface import *`
 
 <br />
 
@@ -19,4 +19,4 @@ Alternatively, one can open a JupyterHub instance from https://pswww.slac.stanfo
 import sys
 sys.path.append("/cds/home/{path_to}/sfx_utils/sfx_utils/")
 ```
-so that the desired modules can be conveniently improted, e.g.: `from run_diagnostics import *`
+so that the desired modules can be conveniently imported, e.g.: `from run_diagnostics import *`
