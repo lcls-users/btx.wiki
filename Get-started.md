@@ -1,4 +1,4 @@
-How to get started accessing, visualizing and processing data. The following instructions apply to the psana clusters.
+How to get started accessing, visualizing and processing data. The following instructions apply to the psana cluster.
 
 #### From IPython 
 
@@ -21,4 +21,4 @@ sys.path.append("/cds/home/{path_to}/sfx_utils/sfx_utils/")
 ```
 enables the desired modules to be conveniently imported, e.g.: `from psana_interface import *`
 
-#### Miscellaneous notes about the psana clusters
+#### Miscellaneous notes about the psana nodes
