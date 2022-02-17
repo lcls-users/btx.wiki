@@ -19,4 +19,4 @@ Alternatively, one can open a JupyterHub instance from https://pswww.slac.stanfo
 import sys
 sys.path.append("/cds/home/{path_to}/sfx_utils/sfx_utils/")
 ```
-so that the desired modules can be conveniently imported, e.g.: `from run_diagnostics import *`
+so that the desired modules can be conveniently imported, e.g.: `from psana_interface import *`
