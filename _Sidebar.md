@@ -7,5 +7,6 @@
     - [[ Epix ]]
     - [[ Jungfrau ]]
     - [[ Rayonix ]]
+- [[ Run diagnostics ]]
 - [[ Stream file analysis ]]
 - [[ Timetool analysis ]]
