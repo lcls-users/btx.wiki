@@ -21,4 +21,10 @@ sys.path.append("/cds/home/{path_to}/sfx_utils/sfx_utils/")
 ```
 enables the desired modules to be conveniently imported, e.g.: `from psana_interface import *`
 
+If this gives an error message, you will need to run this via the terminal:
+
+```
+
+´´´
+
 ### Miscellaneous notes about the psana nodes
