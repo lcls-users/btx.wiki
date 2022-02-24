@@ -21,10 +21,18 @@ sys.path.append("/cds/home/{path_to}/sfx_utils/sfx_utils/")
 ```
 enables the desired modules to be conveniently imported, e.g.: `from psana_interface import *`
 
-If this gives an error message, you will need to run this via the terminal:
+Make sure you are running your scripts on the LCLS-I-py3 kernel.
+
+##Error message when starting the Jupyter hub
+
+If this gives an error message, you will need to fix your ssh keys. Login to your account:
 
 ```
-
+ssh myuserid@pslogin.slac.stanford.edu
+´´´
+and run the following line:
+```
+/cds/group/psdm/sw/jupyterhub/psjhub/jhub/generate-keys.sh 
 ´´´
 
 ### Miscellaneous notes about the psana nodes
