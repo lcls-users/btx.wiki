@@ -14,7 +14,7 @@ will produce the following plot:
 To produce a peakogram of the reflections' intensity distribution as a function of resolution and a few other useful intensity-analysis plots, use the following lines of code:
 ```
 st = StreamInterface("example.stream") 
-st.plot_cell_parameters()
+st.plot_peakogram()
 ```
 By using the default `cell_only=False`, all the reflection information gets stored in the object under the class variable `st.stream_data`. The following plot is produced:
 ![150027251-55cd962d-aab9-412d-b97c-5b95cf36c5cf](https://user-images.githubusercontent.com/6363287/154587932-ff3db11a-946d-40bc-8b03-589b645cb432.png)
