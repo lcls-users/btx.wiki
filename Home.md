@@ -1,4 +1,4 @@
-Welcome to the sfx wiki!
+Welcome to the `btx` wiki!
 
 The purpose of this wiki is not to make a new Confluence. This wiki aims at the following:
 
