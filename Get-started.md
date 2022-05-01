@@ -17,7 +17,7 @@ This permits loading modules directly in IPython, e.g.: `from btx.psana_interfac
 Alternatively, one can open a JupyterHub instance using the LCLS-I py3 kernel from https://pswww.slac.stanford.edu/. Running the following:
 ```
 import sys
-sys.path.append("/cds/sw/package/autosfx/btx/btx")
+sys.path.append("/cds/sw/package/autosfx/btx")
 ```
 enables the desired modules to be conveniently imported, e.g.: `from psana_interface import *`
 
