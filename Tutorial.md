@@ -24,6 +24,14 @@ $ . elog_submit.sh -c ../tutorial/mfxlv4920.yaml -t opt_distance -n 1
 ```
 will estimate the distance to the detector and generate a new CrystFEL-style geometry file with the `coffset` parameter updated accordingly. A figure of the fit can be found at: `${config.root_dir}/geom/figs/r${run:04}.png`.
 
+These plots may give a sense of good parameters to use for generating a new, experiment-specific mask. The following:
+```
+$ . elog_submit.sh -c ../tutorial/mfxlv4920.yaml -t build_mask -n 1
+```
+pulls a collection of random images from the run and masks pixels whose intensities fall outside the user-defined threshold values. This mask can be combined with a previous mask, and a set width of border pixels can be masked as well depending on the config task arguments.
+
+**Step 3: crystal analysis**
+
 If the run is a crystal sample, peak finding and indexing should be sequentially run:
 ```
 $ . elog_submit.sh -c ../tutorial/mfxlv4920.yaml -t find_peaks -n 8
