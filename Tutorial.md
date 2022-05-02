@@ -1,5 +1,4 @@
-The below tutorial outlines how to perform SFX data processing from the command line on the psana cluster.
-Tasks (`-t`) that benefit from parallelization can be run using `${ncores}` CPUs.
+The below tutorial outlines how to perform SFX data processing from the command line on the psana cluster, and specifically the psffb nodes. For processing using the psanaq nodes, the following arguments should be added to each command: `-f SLAC -q psanaq`. Tasks (`-t`) that benefit from parallelization can be run using `${ncores}` CPUs.
 
 **Step 1: set up**
 
