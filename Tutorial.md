@@ -1,5 +1,5 @@
 The below tutorial outlines how to perform SFX data processing from the command line on the psana cluster.
-Tasks (`-t`) that benefit from parallelization can be run using ${ncores}` CPUs.
+Tasks (`-t`) that benefit from parallelization can be run using `${ncores}` CPUs.
 
 **Step 1: set up**
 
