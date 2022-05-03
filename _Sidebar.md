@@ -1,6 +1,7 @@
 [[ Home ]]
 - [[ Get started ]]
 - [[ Tutorial ]]
+  - [[ Config file ]]
 - [[ Detectors ]]
   - [[ Detector calibration ]]
   - [[ Detector geometry ]]
