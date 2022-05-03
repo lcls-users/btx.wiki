@@ -2,7 +2,7 @@ The below tutorial outlines how to perform SFX data processing from the command 
 
 **Step 0: config file**
 
-Parameters for all of the data processing steps are listed in a config (.yaml) file, organized by task. An example config file with reasonable default parameters can be found in the tutorials directory at mfxp22820_ffb_elog.yaml and mfxlv4920.yaml for data analysis on the psffb and psanaq nodes, respectively. The key entries to update are: `root_dir`, `exp`, `run`, `det_type`, `center` (under `opt_distance`), `cell`, and `tag`. 
+Parameters for all of the data processing steps are listed in a config (.yaml) file, organized by task. More information about the config file can be found [here](https://github.com/lcls-users/btx/wiki/Config-file).
 
 **Step 1: metrology set up**
 
