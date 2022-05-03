@@ -12,16 +12,16 @@ fetch_mask:
 fetch_geom:
 
 build_mask:
-  thresholds: -10 2000
-  n_images: 10
-  n_edge: 2
+  thresholds: -10 2000                                                 # lower and upper thresholds 
+  n_images: 10                                                         # number of random images to draw
+  n_edge: 2                                                            # number of edge pixels to mask
   combine: True                                                        # if True, combine with mask downloaded from mrxv
 
 run_analysis:
-  max_events: -1
+  max_events: -1                                                       # if -1, process entire run
 
 opt_distance:
-  center: 960 960
+  center: 960 960                                                      
 
 find_peaks:
   tag: ''
@@ -39,15 +39,15 @@ find_peaks:
   nsigm: 10.0
 
 index:
-  tag: 'test'
+  tag: 'sample1'
   int_radius: '3,4,5'
   methods: 'mosflm'
-  cell: '/cds/data/drpsrcf/mfx/mfxp22820/scratch/btx/sample.cell'
+  cell: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/sample1.cell'
   tolerance: '5,5,5,1.5'
   no_revalidate: True
   multi: True
   profile: True
 
 stream_analysis:
-  tag: 'test'
+  tag: 'sample1'
 ```
