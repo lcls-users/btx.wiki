@@ -1,0 +1,53 @@
+Experiment and analysis parameters are collected in a config (.yaml) file that is structured by task. Representative .yaml files can be found in the tutorial folder, with mfxlv4920.yaml and mfxp22820_ffb_elog.yaml as examples for running on the psanaq and psffb nodes, respectively. A template, annotated file with reasonable default parameters for most tasks follows:
+```
+setup:
+  root_dir: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/' # data analysis folder
+  exp: '{experiment}'
+  run: 1                                                               # update for each run 
+  det_type: '{detector}'                                               # e.g. Rayonix, epix10k2M, Jungfrau4M
+
+fetch_mask:
+  dataset: '/entry_1/data_1/mask'                                      # only applicable for CrystFEL masks
+
+fetch_geom:
+
+build_mask:
+  thresholds: -10 2000
+  n_images: 10
+  n_edge: 2
+  combine: True                                                        # if True, combine with mask downloaded from mrxv
+
+run_analysis:
+  max_events: -1
+
+opt_distance:
+  center: 960 960
+
+find_peaks:
+  tag: ''
+  psana_mask: False
+  min_peaks: 10
+  max_peaks: 2048
+  npix_min: 2
+  npix_max: 30
+  amax_thr: 40.
+  atot_thr: 180.
+  son_min: 10.0
+  peak_rank: 3
+  r0: 3.0
+  dr: 2.0
+  nsigm: 10.0
+
+index:
+  tag: 'test'
+  int_radius: '3,4,5'
+  methods: 'mosflm'
+  cell: '/cds/data/drpsrcf/mfx/mfxp22820/scratch/btx/sample.cell'
+  tolerance: '5,5,5,1.5'
+  no_revalidate: True
+  multi: True
+  profile: True
+
+stream_analysis:
+  tag: 'test'
+```
