@@ -1,6 +1,10 @@
 The below tutorial outlines how to perform SFX data processing from the command line on the psana cluster, and specifically the psffb nodes. For processing using the psanaq nodes, the following arguments should be added to each command: `-f SLAC -q psanaq`. Tasks (`-t`) that benefit from parallelization can be run using `${ncores}` CPUs.
 
-**Step 1: set up**
+**Step 0: config file**
+
+Parameters for all of the data processing steps are listed in a config (.yaml) file, organized by task. An example config file with reasonable default parameters can be found in the tutorials directory at mfxp22820_ffb_elog.yaml and mfxlv4920.yaml for data analysis on the psffb and psanaq nodes, respectively. The key entries to update are: `root_dir`, `exp`, `run`, `det_type`, `center` (under `opt_distance`), `cell`, and `tag`. 
+
+**Step 1: metrology set up**
 
 The most recent mask and geometry files can be retrieved from the metrology archive [mrxv](https://github.com/lcls-users/mrxv) as follows:
 ```
