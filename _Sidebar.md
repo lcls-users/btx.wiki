@@ -2,6 +2,7 @@
 - [[ Get started ]]
 - [[ Tutorial ]]
   - [[ Config file ]]
+  - [[ Directory structure ]]
 - [[ Detectors ]]
   - [[ Detector calibration ]]
   - [[ Detector geometry ]]
