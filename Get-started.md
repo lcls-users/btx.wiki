@@ -10,7 +10,7 @@ Then from the terminal, activate a psana conda environment:
 ```
 $ source /reg/g/psdm/etc/psconda.sh -py3
 ```
-This permits loading modules directly in IPython, e.g.: `from btx.psana_interface import *`
+This permits loading modules directly in IPython, e.g.: `from btx.interfaces.psana_interface import *`
 
 ### From JupyterHub
 
