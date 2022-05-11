@@ -37,7 +37,7 @@ and run the following line:
 
 ### Miscellaneous notes about the psana nodes and clusters
 
-* DRP_FFB, the fast-feedback nodes can be accessed by `ssh psffb`. Data live in f`/cds/data/drpsrcf/{instrument}/{experiment}/xtc`.
-* PSDM, the data management cluster can be accessed by `ssh psana`. Data live in f`/cds/data/psdm/{instrument}/{experiment}/xtc`.
+* DRP_FFB, the fast-feedback nodes can be accessed by `ssh psffb`, with data at: f`/cds/data/drpsrcf/{instrument}/{experiment}`.
+* PSDM, the data management cluster can be accessed by `ssh psana`, with data at: f`/cds/data/psdm/{instrument}/{experiment}`.
 
 ### NERSC remote analysis
