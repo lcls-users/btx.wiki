@@ -37,7 +37,8 @@ and run the following line:
 
 ### Miscellaneous notes about the psana nodes and clusters
 
-* **DRP_FFB**, the fast-feedback nodes: access by `ssh psffb`, data at: f`/cds/data/drpsrcf/{instrument}/{experiment}`.
-* **PSDM**, the data management cluster: access by `ssh psana`, data at: f`/cds/data/psdm/{instrument}/{experiment}`.
+After logging into `user@pslogin.slac.stanford.edu`, one can access various psana nodes including:
+* **DRP_FFB**, the fast-feedback nodes. Access by `ssh psffb`, data at: f`/cds/data/drpsrcf/{instrument}/{experiment}`.
+* **PSDM**, the data management cluster. Access by `ssh psana`, data at: f`/cds/data/psdm/{instrument}/{experiment}`.
 
 ### NERSC remote analysis
