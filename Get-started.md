@@ -35,7 +35,9 @@ and run the following line:
 /cds/group/psdm/sw/jupyterhub/psjhub/jhub/generate-keys.sh 
 ```
 
-### Miscellaneous notes about the psana nodes
+### Miscellaneous notes about the psana nodes and clusters
 
+* DRP_FFB, the fast-feedback nodes can be accessed by `ssh psffb`. Data live in f`/cds/data/drpsrcf/{instrument}/{experiment}/xtc`.
+* PSDM, the data management cluster can be accessed by `ssh psana`. Data live in f`/cds/data/psdm/{instrument}/{experiment}/xtc`.
 
 ### NERSC remote analysis
