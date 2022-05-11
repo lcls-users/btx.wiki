@@ -37,7 +37,7 @@ and run the following line:
 
 ### Miscellaneous notes about the psana nodes and clusters
 
-After logging into `user@pslogin.slac.stanford.edu`, one can access various psana nodes including:
+After logging into `user@pslogin.slac.stanford.edu`, one can access clusters including:
 * **DRP_FFB**, the fast-feedback nodes. Access by `ssh psffb`, data at `/cds/data/drpsrcf/{instrument}/{experiment}`.
 * **PSDM**, the data management cluster. Access by `ssh psana`, data at `/cds/data/psdm/{instrument}/{experiment}`.
 
