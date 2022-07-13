@@ -7,7 +7,7 @@ setup:
   det_type: '{detector}'                                               # e.g. Rayonix, epix10k2M, Jungfrau4M
 
 fetch_mask:
-  dataset: '/entry_1/data_1/mask'                                      # only applicable for CrystFEL masks
+  dataset: '/entry_1/data_1/mask'                                      # only applicable for CrystFEL masks; if this fails, try '/data/data'
 
 fetch_geom:
 
