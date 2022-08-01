@@ -2,6 +2,7 @@
 - [[ Get started ]]
 - [[ Tutorial ]]
   - [[ Config file ]]
+- [[ Error messages ]]
 - [[ Detectors ]]
   - [[ Detector calibration ]]
   - [[ Detector geometry ]]
