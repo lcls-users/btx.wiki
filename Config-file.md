@@ -2,14 +2,14 @@ Experiment and analysis parameters are collected in a config (.yaml) file that i
 ```
 setup:
   queue: '{queue}'                                                                     # e.g. ffbh3q, psanaq, psfehq
-  root_dir: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/'                 # data analysis folder
+  root_dir: '/cds/data/drpsrcf/{instrument}/{exp}/scratch/btx/'                 # data analysis folder
   exp: '{experiment}'                                                                  # experiment name
   run: 1                                                                               # update for each run 
   det_type: '{detector}'                                                               # e.g. Rayonix, epix10k2M, Jungfrau4M
   event_receiver: 'evr0'                                                               # optional, for time-resolved experiments
   event_code: 205                                                                      # optional, for time-resolved experiments
   event_logic: False                                                                   # optional, for time-resolved experiments
-  cell: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/cell/reference.cell'  # optional, if reference cell is known
+  cell: '/cds/data/drpsrcf/{instrument}/{exp}/scratch/btx/cell/reference.cell'  # optional, if reference cell is known
 
 fetch_mask:
   dataset: '/entry_1/data_1/mask'                                      # only applicable for CrystFEL masks; if this fails, try '/data/data'
