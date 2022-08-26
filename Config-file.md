@@ -1,15 +1,15 @@
 Experiment and analysis parameters are collected in a config (.yaml) file that is structured by task. Representative .yaml files can be found in the tutorial folder, with mfxlv4920.yaml and mfxp22820_ffb_elog.yaml as examples for running on the psanaq and psffb nodes, respectively. A template, annotated file with reasonable default parameters for most tasks follows:
 ```
 setup:
-  queue: '{queue}'                                                                     # e.g. ffbh3q, psanaq, psfehq
-  root_dir: '/cds/data/drpsrcf/{instrument}/{exp}/scratch/btx/'                 # data analysis folder
-  exp: '{experiment}'                                                                  # experiment name
-  run: 1                                                                               # update for each run 
-  det_type: '{detector}'                                                               # e.g. Rayonix, epix10k2M, Jungfrau4M
-  event_receiver: 'evr0'                                                               # optional, for time-resolved experiments
-  event_code: 205                                                                      # optional, for time-resolved experiments
-  event_logic: False                                                                   # optional, for time-resolved experiments
-  cell: '/cds/data/drpsrcf/{instrument}/{exp}/scratch/btx/cell/reference.cell'  # optional, if reference cell is known
+  queue: '{queue}'                                                       # e.g. ffbh3q, psanaq, psfehq
+  root_dir: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/'                 # data analysis folder
+  exp: '{experiment}'                                                    # experiment name
+  run: 1                                                                 # update for each run 
+  det_type: '{detector}'                                                 # e.g. Rayonix, epix10k2M, Jungfrau4M
+  event_receiver: 'evr0'                                                 # optional, for time-resolved experiments
+  event_code: 205                                                        # optional, for time-resolved experiments
+  event_logic: False                                                     # optional, for time-resolved experiments
+  cell: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/cell/reference.cell'  # optional, if reference cell is known
 
 fetch_mask:
   dataset: '/entry_1/data_1/mask'                                      # only applicable for CrystFEL masks; if this fails, try '/data/data'
