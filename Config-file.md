@@ -12,15 +12,15 @@ setup:
   cell: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/cell/reference.cell'  # optional, if reference cell is known
 
 fetch_mask:
-  dataset: '/entry_1/data_1/mask'                                      # only applicable for CrystFEL masks; if this fails, try '/data/data'
+  dataset: '/entry_1/data_1/mask'                                        # only applicable for CrystFEL masks; if this fails, try '/data/data'
 
 fetch_geom:
 
 build_mask:
-  thresholds: -10 2000                                                 # lower and upper thresholds 
-  n_images: 10                                                         # number of random images to draw
-  n_edge: 2                                                            # number of edge pixels to mask
-  combine: True                                                        # if True, combine with mask downloaded from mrxv
+  thresholds: -10 2000                                                   # lower and upper thresholds 
+  n_images: 10                                                           # number of random images to draw
+  n_edge: 2                                                              # number of edge pixels to mask
+  combine: True                                                          # if True, combine with mask downloaded from mrxv
 
 run_analysis:
   max_events: -1                                                       # if -1, process entire run
