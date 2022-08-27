@@ -59,25 +59,25 @@ index:                                                                   # Index
 stream_analysis:
   tag: 'sample1'
 
-merge:
-  tag: 'dark'
-  symmetry: '2/m_uab'
-  iterations: 1
-  model: 'unity'
-  foms: 'CCstar Rsplit'
-  nshells: 10
-  highres: 1.9
+merge:                                                                    # Merge reflections: stream to mtz 
+  tag: 'dark'                                                             # nomenclature of input/output
+  symmetry: '2/m_uab'                                                     # sample's symmetry
+  iterations: 1                                                           # number of partialator iterations
+  model: 'unity'                                                          # partialtor merging model
+  foms: 'CCstar Rsplit'                                                   # figures of merit
+  nshells: 10                                                             # number of resolution shells for FOMs
+  highres: 1.9                                                            # high resolution cut-off
 
 solve:                                                                    # Molecular replacement and automated refinement
   tag: 'dark'                                                             # sample name for input and output
   pdb: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/cell/reference.pdb'     # search model for MR
 
-refine_center:
-  runs: 97 101
-  dx: -1 1 3
-  dy: -1 1 3
+refine_center:                                                            # Refine position of detector center
+  runs: 1 10                                                              # Runs to scan
+  dx: -1 1 3                                                              # (min, max, n_steps) for search in pixels along x coordinate
+  dy: -1 1 3                                                              # (min, max, n_steps) for search in pixels along y coordinate
  
-refine_distance:
-  runs: 100 105
-  dz: -0.001 0.001 5
+refine_distance:                                                          # Refine detector distance
+  runs: 1 10                                                              # Runs to scan
+  dz: -0.001 0.001 5                                                      # (min, max, n_steps) for search in meters
 ```
