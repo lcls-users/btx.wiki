@@ -31,7 +31,7 @@ opt_geom:                                                                # Optim
   threshold: 1000000                                                     # mask pixels above this threshold 
 
 find_peaks:                                                              # Perform peak finding using psana's algorithm   
-  tag: ''                                                                # information about the parameters can be found [here](https://confluence.slac.stanford.edu/display/PSDM/Hit+and+Peak+Finding+Algorithms)
+  tag: ''                                                                # information about the parameters can be found on Confluence
   psana_mask: False                                                      
   min_peaks: 10
   max_peaks: 2048
