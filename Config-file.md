@@ -11,23 +11,21 @@ setup:
   event_logic: False                                                     # optional, for time-resolved experiments
   cell: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/cell/reference.cell'  # optional, if reference cell is known
 
-fetch_mask:
+fetch_mask:                                                              # Fetch most recent mask from mrxv
   dataset: '/entry_1/data_1/mask'                                        # only applicable for CrystFEL masks; if this fails, try '/data/data'
 
-fetch_geom:
+fetch_geom:                                                              # Fetch most recent CrystFEL geometry file from mrxv
 
-build_mask:
+build_mask:                                                              # Build a mask based on thresholding random images
   thresholds: -10 2000                                                   # lower and upper thresholds 
   n_images: 10                                                           # number of random images to draw
   n_edge: 2                                                              # number of edge pixels to mask
   combine: True                                                          # if True, combine with mask downloaded from mrxv
 
-#
-run_analysis:
+run_analysis:                                                            # Run statistics: trajectory and powder
   max_events: -1                                                         # if -1, process entire run
 
-# Optimize geometry based on silver behenate
-opt_geom:                                                                
+opt_geom:                                                                # Optimize geometry based on silver behenate                                                             
   n_iterations: 5                                                        # number of optimization iterations
   n_peaks: 3                                                             # number of peaks to use for distance optimization
   threshold: 1000000                                                     # mask pixels above this threshold 
@@ -48,9 +46,10 @@ find_peaks:
   nsigm: 10.0
 
 index:
+  tag_cxi:
   tag: 'sample1'
   int_radius: '3,4,5'
-  methods: 'mosflm'
+  methods: 'mosflm,xds'
   cell: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/sample1.cell'
   tolerance: '5,5,5,1.5'
   no_revalidate: True
