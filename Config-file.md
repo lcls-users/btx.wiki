@@ -31,7 +31,7 @@ opt_geom:                                                                # Optim
   threshold: 1000000                                                     # mask pixels above this threshold 
 
 find_peaks:                                                              # Perform peak finding using psana's algorithm   
-  tag: ''                                                                # information about the parameters can be found on Confluence
+  tag: 'dark'                                                            # suffix for cxi files, use '' if no tag is desired
   psana_mask: False                                                      
   min_peaks: 10
   max_peaks: 2048
@@ -45,9 +45,9 @@ find_peaks:                                                              # Perfo
   dr: 2.0
   nsigm: 10.0
 
-index:
-  tag_cxi:
-  tag: 'sample1'
+index:                                                                   # Index using CrystFEL's indexamajig  
+  tag_cxi: 'dark'                                                        # should match the tag entry of the find_peaks task
+  tag: 'dark'
   int_radius: '3,4,5'
   methods: 'mosflm,xds'
   cell: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/sample1.cell'
