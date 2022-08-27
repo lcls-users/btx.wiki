@@ -47,15 +47,37 @@ find_peaks:                                                              # Perfo
 
 index:                                                                   # Index using CrystFEL's indexamajig  
   tag_cxi: 'dark'                                                        # should match the tag entry of the find_peaks task
-  tag: 'dark'
-  int_radius: '3,4,5'
-  methods: 'mosflm,xds'
-  cell: '/cds/data/drpsrcf/{instrument}/{experiment}/scratch/btx/sample1.cell'
+  tag: 'dark'                                                            # output will be {tag}.stream
+  int_radius: '3,4,5'                                                    # integration radii
+  methods: 'mosflm,xds'                                                  # indexing methods to apply
+  cell: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/cell/reference.cell'  # omit entry for cell-free indexing
   tolerance: '5,5,5,1.5'
   no_revalidate: True
-  multi: True
+  multi: True                                                            # multi-lattice indexing
   profile: True
 
 stream_analysis:
   tag: 'sample1'
+
+merge:
+  tag: 'dark'
+  symmetry: '2/m_uab'
+  iterations: 1
+  model: 'unity'
+  foms: 'CCstar Rsplit'
+  nshells: 10
+  highres: 1.9
+
+solve:                                                                    # Molecular replacement and automated refinement
+  tag: 'dark'                                                             # sample name for input and output
+  pdb: '/cds/data/drpsrcf/{ins}/{exp}/scratch/btx/cell/reference.pdb'     # search model for MR
+
+refine_center:
+  runs: 97 101
+  dx: -1 1 3
+  dy: -1 1 3
+ 
+refine_distance:
+  runs: 100 105
+  dz: -0.001 0.001 5
 ```
