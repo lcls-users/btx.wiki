@@ -22,10 +22,12 @@ build_mask:
   n_edge: 2                                                              # number of edge pixels to mask
   combine: True                                                          # if True, combine with mask downloaded from mrxv
 
+#
 run_analysis:
   max_events: -1                                                         # if -1, process entire run
 
-opt_geom:                                                                # Optimize geometry based on silver behenate
+# Optimize geometry based on silver behenate
+opt_geom:                                                                
   n_iterations: 5                                                        # number of optimization iterations
   n_peaks: 3                                                             # number of peaks to use for distance optimization
   threshold: 1000000                                                     # mask pixels above this threshold 
