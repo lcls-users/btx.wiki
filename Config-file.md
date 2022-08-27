@@ -30,9 +30,9 @@ opt_geom:                                                                # Optim
   n_peaks: 3                                                             # number of peaks to use for distance optimization
   threshold: 1000000                                                     # mask pixels above this threshold 
 
-find_peaks:
-  tag: ''
-  psana_mask: False
+find_peaks:                                                              # Perform peak finding using psana's algorithm   
+  tag: ''                                                                # information about the parameters can be found [here](https://confluence.slac.stanford.edu/)
+  psana_mask: False                                                      
   min_peaks: 10
   max_peaks: 2048
   npix_min: 2
