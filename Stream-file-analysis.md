@@ -3,7 +3,7 @@ A `StreamInterface` class is provided to streamline extracting information .stre
 ### Unit cell distributions
 For the unit cell distributions of the imaged crystals (similar to _CrystFEL_'s Unit Cell Explorer): 
 ```
-from stream_interface import *
+from istream import *
 st = StreamInterface("example.stream", cell_only=True)
 st.plot_cell_parameters()
 ```
