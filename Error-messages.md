@@ -6,3 +6,7 @@ Below is a list of various error messages that have been encountered and their s
 - `SystemError: Negative size passed to PyBytes_FromStringAndSize`
 
    Memory error when trying to gather results from many ranks using mpi4py. The easiest fix is to reduce the number of total ranks.
+
+- `'RuntimeError: IData::Exception: dataset directory is missing: /cds/data/psdm//mfx/mfxx1005021/xtc [in function files at IData/src/Dataset.cpp:377]'`
+
+   The version of psana python may be outdated.
