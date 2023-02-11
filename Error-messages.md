@@ -14,3 +14,7 @@ Below is a list of various error messages that have been encountered and their s
 - `shutil.SameFileError: '../ap_mfxc00120_203.yaml' and '/cds/data/psdm/mfx/mfxc00120/scratch/apeck/ap_mfxc00120_203.yaml' are the same file`
 
    Make sure that the yaml is not in the config.setup.root_dir.
+
+- `Pattern cannot be NULL\n Invalid peak path (null)\n Failed to get peaks from HDF5 file.`
+
+   Make sure that the CrystFEL geom file has the correct header. (See `modify_crystfel_header` in btx/misc/metrology.py.)
